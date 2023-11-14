@@ -15,5 +15,4 @@ public class OrderItem {
     private Long id;
     private String productId;
     private int quantity;
-    private Order order;
 }
